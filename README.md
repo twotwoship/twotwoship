@@ -31,6 +31,19 @@ Embedded Systems
 
 ---
 
+### 🍀 Final Project · Lucky Kernel
+
+**KR260 FPGA Logic Analyzer**
+
+- Captures digital signals on the FPGA and streams samples through AXI DMA, a Linux device driver, and TCP to a desktop waveform viewer.
+- My role: built the Linux TCP server and Qt waveform viewer, designed the TCP protocol, and coordinated integration across the FPGA, driver, and application.
+
+`KR260` `AXI DMA` `Embedded Linux` `C` `C++/Qt` `TCP`
+
+[Code](https://github.com/twotwoship/lucky_kernel)
+
+---
+
 ### 🔧 Selected Projects
 
 #### Board Guard · PCB Inspection & Sorting
